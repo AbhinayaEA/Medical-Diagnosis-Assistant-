@@ -1,8 +1,37 @@
-venv/
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
 .env
-data/knowledge_base/*.faiss
-data/knowledge_base/*.json
-models/*.joblib
-.streamlit/
+.env.*
+!.env.example
+
+# IDE files
+.vscode/
+.idea/
+
+# Logs and temporary files
+*.log
+temp/
+tmp/
+
+# Generated medical documents and indexes
+data/raw/*
+data/processed/*
+data/knowledge_base/*
+
+# Keep folder structure
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/knowledge_base/.gitkeep
+
+# OS files
+.DS_Store
+Thumbs.db
